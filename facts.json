@@ -1,0 +1,25 @@
+{
+  "n": 42,
+  "valid_pairs": 34,
+  "area_km2": 10.5,
+  "low_road": 2,
+  "low_built": 7,
+  "missing_BFD": 1,
+  "climate_unique_counts": {
+    "clim_temp_mean_C": 1,
+    "clim_wind_mean_ms": 1,
+    "clim_dewpoint_mean_C": 1,
+    "clim_CSI_partial_mean": 1,
+    "clim_CSI_partial_max": 1,
+    "clim_CSI_partial_premonsoon_mean": 1
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "seed": 20261217
+}
