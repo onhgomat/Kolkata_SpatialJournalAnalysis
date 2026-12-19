@@ -1,0 +1,9 @@
+metric,actual,reference
+valid_cells,34.0,34.0
+interfaces,54.0,54.0
+pearson,0.9579805134646312,0.958
+spearman,0.9247570040022868,0.925
+density_q75,0.9193309536900982,0.9193
+overlap,13.0,13.0
+jaccard,0.8666666666666667,0.867
+persistent_overlap,12.0,12.0
