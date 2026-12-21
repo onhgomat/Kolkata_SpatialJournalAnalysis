@@ -1,0 +1,9 @@
+figure,description,observations,grid_cells,format,dpi
+SKATER_Cluster_Heatmap_k2,SKATER spatial clusters for k=2,34,42,PNG and PDF,600
+SKATER_Cluster_Heatmap_k3,SKATER spatial clusters for k=3,34,42,PNG and PDF,600
+SKATER_Cluster_Heatmap_k4,SKATER spatial clusters for k=4,34,42,PNG and PDF,600
+SKATER_Cluster_Heatmap_k5,SKATER spatial clusters for k=5,34,42,PNG and PDF,600
+SKATER_Cluster_Heatmap_k6,SKATER spatial clusters for k=6,34,42,PNG and PDF,600
+SKATER_RFD_Heatmap,Standardized Road Fractal Dimension,34,42,PNG and PDF,600
+SKATER_BFD_Heatmap,Standardized Building Fractal Dimension,34,42,PNG and PDF,600
+SKATER_Combined_Journal_Heatmap,Five SKATER configurations and two dimension maps,34,42,PNG and PDF,600
