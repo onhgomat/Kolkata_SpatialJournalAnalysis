@@ -1,0 +1,2 @@
+number_of_runs,mean_ARI,std_ARI,minimum_ARI,maximum_ARI
+20,1.0,0.0,1.0,1.0
