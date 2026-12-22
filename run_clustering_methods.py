@@ -72,8 +72,27 @@ def cluster(features, k, connectivity=None):
     return model.fit_predict(features)
 
 
+def canonicalize_labels(features, labels):
+    """Assign labels in a stable order based on standardized feature centroids."""
+    centroids = np.column_stack([
+        np.array([
+            features[labels == cluster, 0].mean()
+            for cluster in range(labels.max() + 1)
+        ]),
+        np.array([
+            features[labels == cluster, 1].mean()
+            for cluster in range(labels.max() + 1)
+        ]),
+    ])
+    order = np.lexsort((centroids[:, 1], centroids[:, 0]))
+    remap = {old: new for new, old in enumerate(order)}
+    return np.array([remap[label] for label in labels], dtype=int)
+
+
 def save_assignments(cells, labels, k, output_dir, method):
-    output = cells[["grid_id", "row", "col"]].copy()
+    output = cells[
+        ["grid_id", "row", "col", "RFD_z", "BFD_z"]
+    ].copy()
     output[f"{method}_cluster"] = labels.astype(int)
     output_dir.mkdir(parents=True, exist_ok=True)
     output.to_csv(output_dir / f"{method}_assignments_k{k}.csv", index=False)
@@ -92,6 +111,8 @@ def main():
     for k in K_VALUES:
         ward_labels = cluster(features, k)
         skater_labels = cluster(features, k, connectivity)
+        ward_labels = canonicalize_labels(features, ward_labels)
+        skater_labels = canonicalize_labels(features, skater_labels)
         save_assignments(cells, ward_labels, k, WARD_DIR, "ward")
         save_assignments(cells, skater_labels, k, SKATER_DIR, "skater")
         print(
