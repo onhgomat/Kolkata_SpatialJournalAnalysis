@@ -27,7 +27,16 @@ def main():
         "clustering_internal_metrics.csv",
         "clustering_comparison_metrics.csv",
         "clustering_comparison_heatmap.png",
+        "clustering_comparison_heatmap.pdf",
+        "clustering_metrics_by_k.png",
+        "clustering_metrics_by_k.pdf",
         "spectral_jmis_affinity_metrics.csv",
+        "table_internal_metrics_published.csv",
+        "table_jmis_comparison_published.csv",
+        "table_internal_metrics.tex",
+        "table_jmis_comparison.tex",
+        "methodology_metadata.json",
+        "recommended_methodology.csv",
     ]
     for name in required:
         checks.append(check(
