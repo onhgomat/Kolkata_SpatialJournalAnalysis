@@ -1,0 +1,2 @@
+method,number_of_clusters,cluster_sizes,within_cluster_mean_JMIS,between_cluster_mean_JMIS,within_cluster_mean_affinity,between_cluster_mean_affinity
+Spectral k=3,3,"{0: 5, 1: 15, 2: 14}",0.6676983541807447,1.481437889151957,0.6463354223832097,0.15673881545030738

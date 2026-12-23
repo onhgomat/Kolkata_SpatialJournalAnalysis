@@ -1,0 +1,5 @@
+method,role,selection_basis
+JMIS,Primary,Direct continuous edge-level morphological contrast
+SKATER k=5,Supporting,Highest F1 among the tested SKATER configurations
+Ward k=5,Comparison,Unconstrained feature-space benchmark
+Spectral k=3,Sensitivity,Graph-based optional sensitivity check

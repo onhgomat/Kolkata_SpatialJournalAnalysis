@@ -1,0 +1,21 @@
+\begin{table}
+\caption{Agreement between cluster boundaries and JMIS high-interface edges defined by the 75th percentile threshold.}
+\label{tab:jmis-clustering-comparison}
+\begin{tabular}{lrrrrrrr}
+\toprule
+method & precision & recall & F1 & Jaccard & MCC & balanced\_accuracy & boundary\_interior\_JMIS\_ratio \\
+\midrule
+SKATER k=2 & 1.0000 & 0.2143 & 0.3529 & 0.2143 & 0.4100 & 0.6071 & 3.1557 \\
+SKATER k=3 & 1.0000 & 0.3571 & 0.5263 & 0.3571 & 0.5399 & 0.6786 & 3.2970 \\
+SKATER k=4 & 1.0000 & 0.6429 & 0.7826 & 0.6429 & 0.7559 & 0.8214 & 3.1242 \\
+SKATER k=5 & 1.0000 & 0.7857 & 0.8800 & 0.7857 & 0.8549 & 0.8929 & 3.0587 \\
+SKATER k=6 & 0.7333 & 0.7857 & 0.7586 & 0.6111 & 0.6709 & 0.8429 & 2.6523 \\
+Spectral k=3 & 1.0000 & 0.5000 & 0.6667 & 0.5000 & 0.6523 & 0.7500 & 2.2187 \\
+Ward k=2 & 1.0000 & 0.3571 & 0.5263 & 0.3571 & 0.5399 & 0.6786 & 3.2970 \\
+Ward k=3 & 0.5455 & 0.8571 & 0.6667 & 0.5000 & 0.5415 & 0.8036 & 2.5609 \\
+Ward k=4 & 0.5000 & 0.8571 & 0.6316 & 0.4615 & 0.4914 & 0.7786 & 2.5262 \\
+Ward k=5 & 0.3750 & 0.8571 & 0.5217 & 0.3529 & 0.3185 & 0.6786 & 2.4674 \\
+Ward k=6 & 0.3939 & 0.9286 & 0.5532 & 0.3824 & 0.3853 & 0.7143 & 2.8079 \\
+\bottomrule
+\end{tabular}
+\end{table}

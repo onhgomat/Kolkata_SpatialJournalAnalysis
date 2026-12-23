@@ -1,0 +1,18 @@
+{
+  "shared_input": {
+    "valid_cells": 34,
+    "rook_edges": 54,
+    "standardized_features": [
+      "RFD_z",
+      "BFD_z"
+    ]
+  },
+  "primary_method": "JMIS",
+  "supporting_method": "SKATER k=5",
+  "comparison_method": "Ward k=5",
+  "sensitivity_method": "Spectral k=3",
+  "JMIS_reference": "Edges with JMIS >= empirical 75th percentile",
+  "method_note": "SKATER-style assignments use Ward linkage with a rook adjacency connectivity constraint; they are not presented as a direct reimplementation of an external SKATER package.",
+  "cluster_label_note": "Cluster IDs are canonicalized by ascending RFD_z centroid and then BFD_z centroid.",
+  "figure_resolution_dpi": 600
+}
